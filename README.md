@@ -1,2 +1,3 @@
-# ultra-time-tracker-cpkm
-Automated issue comment bot repository
+# Ultra Time Tracker Cpkm
+
+Automated issue comment bot repository.
